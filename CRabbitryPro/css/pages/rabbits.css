@@ -1,0 +1,274 @@
+.rabbits-filters {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-6);
+}
+
+.rabbits-filters__search {
+  flex: 1;
+  min-width: 200px;
+  max-width: 320px;
+}
+
+.rabbits-filters__selects {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.rabbit-row {
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-out);
+}
+
+.rabbit-row:hover {
+  background-color: var(--bg-overlay);
+}
+
+.rabbit-row__name-cell {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.rabbit-profile-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.rabbit-profile-header__back {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.rabbit-profile-header__title-wrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.rabbit-profile-header__title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.rabbit-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.rabbit-detail-field__label {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semi);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  margin-bottom: var(--space-1);
+}
+
+.rabbit-detail-field__value {
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  line-height: var(--leading-snug);
+}
+
+.rabbit-detail-field__value--mono {
+  font-family: var(--font-mono);
+  color: var(--accent);
+  font-size: var(--text-xs);
+}
+
+.rabbit-notes {
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+
+.rabbit-notes__label {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semi);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  margin-bottom: var(--space-2);
+}
+
+.rabbit-notes__text {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+  max-width: none;
+}
+
+.health-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+}
+
+.health-timeline__line {
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: var(--border);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.health-timeline__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  position: relative;
+  z-index: 1;
+}
+
+.health-timeline__node {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-elevated);
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.health-timeline__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-pill);
+}
+
+.health-timeline__dot--vaccination { background-color: var(--accent); }
+.health-timeline__dot--illness     { background-color: var(--danger); }
+.health-timeline__dot--treatment   { background-color: var(--warning); }
+.health-timeline__dot--checkup     { background-color: var(--info); }
+.health-timeline__dot--other       { background-color: var(--text-tertiary); }
+
+.health-timeline__content {
+  flex: 1;
+  padding-top: 4px;
+}
+
+.health-timeline__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.health-timeline__description {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-snug);
+  max-width: none;
+}
+
+.health-timeline__medication {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  margin-top: var(--space-1);
+}
+
+.health-timeline__next-checkup {
+  font-size: var(--text-xs);
+  color: var(--accent);
+  margin-top: var(--space-1);
+}
+
+.breeding-history {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.breeding-history__item {
+  padding: var(--space-3);
+  background-color: var(--bg-overlay);
+  border-radius: var(--radius-md);
+}
+
+.breeding-history__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.breeding-history__pair {
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+}
+
+.breeding-history__detail {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  margin-top: var(--space-1);
+}
+
+.photo-upload-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.qr-modal-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-2) 0;
+}
+
+.qr-modal-placeholder {
+  width: 200px;
+  height: 200px;
+  background-color: var(--bg-overlay);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-modal-name {
+  text-align: center;
+}
+
+.qr-modal-id {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-disabled);
+  margin-top: var(--space-2);
+}
+
+@media (max-width: 768px) {
+  .rabbits-filters__search {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .rabbit-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .health-timeline__description {
+    font-size: var(--text-xs);
+  }
+}

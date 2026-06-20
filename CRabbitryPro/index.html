@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RabbitryPro — Professional rabbit farm management for owners and teams." />
+  <meta name="theme-color" content="#0F1117" />
+
+  <title>RabbitryPro</title>
+
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/icons/icon-192.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    as="style"
+    onload="this.rel='stylesheet'"
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+  </noscript>
+
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/reset.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/utilities.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "@supabase/supabase-js": "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm",
+        "dayjs": "https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js",
+        "chart.js": "https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.js",
+        "idb": "https://cdn.jsdelivr.net/npm/idb@8/build/index.js",
+        "qrcode": "https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <div id="app-shell" aria-hidden="true">
+    <aside id="sidebar" aria-label="Main navigation" role="navigation"></aside>
+    <div id="topbar-container"></div>
+  </div>
+
+  <main id="main-content" role="main" tabindex="-1"></main>
+
+  <div id="modal-root" role="dialog" aria-modal="true" aria-label="Dialog" hidden></div>
+  <div id="toast-root" role="status" aria-live="polite" aria-atomic="false"></div>
+
+  <div id="app-loader" aria-label="Loading application" role="status">
+    <div class="app-loader__spinner" aria-hidden="true"></div>
+    <span class="sr-only">Loading RabbitryPro…</span>
+  </div>
+
+  <script type="module" src="/js/app.js"></script>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

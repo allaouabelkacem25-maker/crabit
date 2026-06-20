@@ -1,0 +1,209 @@
+.feeding-layout {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+  align-items: start;
+}
+
+.feeding-today {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.feeding-today__total {
+  margin-bottom: var(--space-3);
+}
+
+.feeding-today__total-label {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.feeding-today__total-value {
+  color: var(--accent);
+  font-weight: var(--weight-semi);
+}
+
+.feeding-today__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+
+.feeding-today__item:hover {
+  border-color: var(--border-strong);
+}
+
+.feeding-today__item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.feeding-today__item-rabbit {
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.feeding-today__item-meta {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.feeding-today__item-time {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.feeding-today__empty {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  padding: var(--space-3) 0;
+}
+
+.feeding-summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.feeding-summary__total-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.feeding-summary__total-label {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.feeding-summary__total-value {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semi);
+  color: var(--text-primary);
+}
+
+.feeding-summary__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.feeding-summary__breakdown-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.feeding-summary__breakdown-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.feeding-summary__breakdown-type {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.feeding-summary__breakdown-kg {
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  font-weight: var(--weight-medium);
+}
+
+.feeding-summary__chart-wrap {
+  margin-top: var(--space-2);
+}
+
+.feeding-summary__empty {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  padding: var(--space-3) 0;
+}
+
+.feeding-filters {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-6);
+}
+
+.feeding-log-table {
+  width: 100%;
+}
+
+.feeding-log-row__rabbit-cell {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.feeding-log-row__quantity {
+  font-weight: var(--weight-medium);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+}
+
+.feeding-log-row__farm-wide {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+.feeding-log-row__notes {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 160px;
+  white-space: normal;
+}
+
+.feeding-log-modal__rabbit-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.feeding-log-modal__type-qty-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+@media (max-width: 768px) {
+  .feeding-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+  }
+
+  .feeding-filters {
+    gap: var(--space-2);
+  }
+
+  .feeding-log-modal__rabbit-row,
+  .feeding-log-modal__type-qty-row {
+    grid-template-columns: 1fr;
+  }
+
+  .feeding-log-row__notes {
+    max-width: 100px;
+  }
+}

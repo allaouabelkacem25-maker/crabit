@@ -1,0 +1,306 @@
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.settings-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+.settings-card--danger {
+  border-color: rgba(var(--danger-rgb), 0.3);
+}
+
+.settings-card__title {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semi);
+  color: var(--text-primary);
+  margin-bottom: var(--space-6);
+}
+
+.settings-card__title--danger {
+  color: var(--danger);
+  margin-bottom: var(--space-2);
+}
+
+.settings-card__subtitle {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  margin-bottom: var(--space-4);
+  max-width: none;
+}
+
+.settings-profile-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.settings-avatar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.settings-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+  background-color: var(--bg-overlay);
+  border: 1px solid var(--border);
+}
+
+.settings-avatar-placeholder {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-md);
+  font-weight: var(--weight-semi);
+  color: var(--accent);
+}
+
+.settings-avatar-btn {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.settings-fields {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.settings-farm-logo-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.settings-farm-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  background-color: var(--bg-overlay);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.settings-farm-logo__initials {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  color: var(--accent);
+}
+
+.settings-members {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.settings-member-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.settings-member-row__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-member-row__name {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.settings-member-row__email {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.settings-member-row__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.settings-invitations {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.settings-invitation-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.settings-invitation-row__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-invitation-row__email {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.settings-invitation-row__meta {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.settings-invitation-row__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.settings-permissions-modal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.settings-permissions-modal__user-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.settings-permissions-modal__presets {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.settings-permissions-modal__module {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.settings-permissions-modal__module-title {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semi);
+  color: var(--text-primary);
+  text-transform: capitalize;
+}
+
+.settings-permissions-modal__actions-row {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.settings-danger-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.settings-danger-item__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-danger-item__title {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.settings-danger-item__body {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  line-height: var(--leading-snug);
+  max-width: none;
+}
+
+.settings-password-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 400px;
+}
+
+.settings-sessions-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@media (max-width: 768px) {
+  .settings-card {
+    padding: var(--space-4);
+  }
+
+  .settings-profile-wrap {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .settings-avatar-wrap {
+    flex-direction: row;
+    gap: var(--space-4);
+  }
+
+  .settings-member-row {
+    flex-wrap: wrap;
+  }
+
+  .settings-member-row__actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .settings-danger-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  .settings-danger-item > button {
+    align-self: flex-start;
+  }
+}

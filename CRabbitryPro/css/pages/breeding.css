@@ -1,0 +1,232 @@
+.breeding-stats {
+  margin-bottom: var(--space-8);
+}
+
+.breeding-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.breeding-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+
+.breeding-card:hover {
+  border-color: var(--border-strong);
+}
+
+.breeding-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.breeding-card__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.breeding-card__pair {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semi);
+  color: var(--text-primary);
+  margin-bottom: var(--space-1);
+  line-height: var(--leading-snug);
+}
+
+.breeding-card__pair-sep {
+  color: var(--text-tertiary);
+  font-weight: var(--weight-regular);
+}
+
+.breeding-card__dates {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.breeding-card__date-item {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.breeding-card__date-value {
+  color: var(--text-secondary);
+}
+
+.breeding-card__date-value--kindled {
+  color: var(--accent);
+}
+
+.breeding-card__kits {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  margin-top: var(--space-1);
+}
+
+.breeding-card__notes {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  margin-top: var(--space-2);
+  line-height: var(--leading-snug);
+}
+
+.breeding-card__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.breeding-calendar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.breeding-calendar__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.breeding-calendar__month {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semi);
+  color: var(--text-primary);
+}
+
+.breeding-calendar__weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.breeding-calendar__weekday {
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--text-disabled);
+  font-weight: var(--weight-semi);
+}
+
+.breeding-calendar__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-1);
+}
+
+.breeding-calendar__cell {
+  min-height: 80px;
+  padding: var(--space-2);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.breeding-calendar__cell--today {
+  border-color: rgba(var(--accent-rgb), 0.4);
+}
+
+.breeding-calendar__day-num {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  line-height: 1;
+  margin-bottom: var(--space-1);
+}
+
+.breeding-calendar__day-num--today {
+  color: var(--accent);
+  font-weight: var(--weight-semi);
+}
+
+.breeding-calendar__event {
+  margin-top: 2px;
+  padding: 2px var(--space-1);
+  border-radius: 3px;
+  font-size: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.breeding-calendar__event--bred {
+  background-color: var(--info-subtle);
+  color: var(--info);
+}
+
+.breeding-calendar__event--kindling {
+  background-color: var(--warning-subtle);
+  color: var(--warning);
+}
+
+.breeding-calendar__legend {
+  display: flex;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.breeding-calendar__legend-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.breeding-calendar__legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.breeding-calendar__legend-dot--bred     { background-color: var(--info-subtle); }
+.breeding-calendar__legend-dot--kindling { background-color: var(--warning-subtle); }
+
+.breeding-calendar__legend-label {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.kindling-modal-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+@media (max-width: 768px) {
+  .breeding-card {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .breeding-card__actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .breeding-calendar__cell {
+    min-height: 52px;
+    padding: var(--space-1);
+  }
+
+  .breeding-calendar__event {
+    font-size: 8px;
+  }
+
+  .kindling-modal-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "RabbitryPro",
+  "short_name": "RabbitryPro",
+  "description": "Professional rabbit farm management for owners and teams.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0F1117",
+  "theme_color": "#0F1117",
+  "lang": "en",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/dashboard",
+      "description": "Go to your farm dashboard"
+    },
+    {
+      "name": "Add rabbit",
+      "url": "/rabbits",
+      "description": "View and manage your rabbits"
+    },
+    {
+      "name": "Alerts",
+      "url": "/alerts",
+      "description": "View active farm alerts"
+    }
+  ],
+  "categories": ["productivity", "agriculture", "business"]
+}
